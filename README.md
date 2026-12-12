@@ -2,7 +2,7 @@
   <img height="280" src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" />
 </div>
 
-<h1 align="center">Hi 👋, I'm Subhranil Baul</h1>
+<h1 align="center">Hi 👋, I'm SW4YZE</h1>
 <h3 align="center">AI/ML Engineer · Full Stack Developer · IoT Systems · Web3 Builder</h3>
 <p align="center">
   <em>Final-year B.Tech CS/AI-ML @ UEM Jaipur · Published Researcher @ IEMECON 2025 · GPA 8.6/10</em>
