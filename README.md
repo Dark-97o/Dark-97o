@@ -4,9 +4,7 @@
 
 <h1 align="center">Hi 👋, I'm SW4YZE</h1>
 <h3 align="center">AI/ML Engineer · Full Stack Developer · IoT Systems · Web3 Builder</h3>
-<p align="center">
-  <em>Final-year B.Tech CS/AI-ML @ UEM Jaipur · Published Researcher @ IEMECON 2025 · GPA 8.6/10</em>
-</p>
+
 
 <div align="center">
   <img src="https://profile-counter.glitch.me/Dark-97o/count.svg?" />
